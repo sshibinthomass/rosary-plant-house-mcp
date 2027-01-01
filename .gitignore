@@ -1,0 +1,28 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Credentials and secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+service-account*.json
+credentials*.json
+*.pem
+*.key
+secrets/
+
+# Logs
+*.log
+audit.jsonl
+audit*.json
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
